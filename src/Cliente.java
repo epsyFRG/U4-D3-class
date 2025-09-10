@@ -3,7 +3,7 @@ public class Cliente {
     private String nome;
     private String cognome;
     private String email;
-    private String dataIscrizione; // per semplicità, String
+    private String dataIscrizione;
 
     public Cliente(String codiceCliente, String nome, String cognome, String email, String dataIscrizione) {
         this.codiceCliente = codiceCliente;
